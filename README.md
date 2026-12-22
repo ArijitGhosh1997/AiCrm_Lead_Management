@@ -1,6 +1,6 @@
 # QA Test Cases & Bug Reports – AI CRM & Lead Management System
 
-This repository showcases QA testing experience on an AI-driven sales automation platform involving CRM integrations, chatbot interactions, and multi-channel communication workflows.
+QA portfolio for an AI-powered CRM and lead engagement platform, covering lead management, AI chatbot and RAG response testing, appointment booking, communication workflows and integration testing.
 
 ---
 
