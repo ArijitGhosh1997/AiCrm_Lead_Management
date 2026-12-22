@@ -1,6 +1,6 @@
 # QA Test Cases & Bug Reports – AI CRM & Lead Management System
 
-QA portfolio for an AI-powered CRM and lead engagement platform, covering lead management, AI chatbot and RAG response testing, appointment booking, communication workflows and integration testing.
+QA portfolio for an AI-powered CRM and lead engagement platform, covering functional testing, API testing, database validation, log analysis, AI chatbot and RAG response testing, integration testing and defect management.
 
 ---
 
